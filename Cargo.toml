@@ -46,7 +46,7 @@ embassy-net-wiznet = { version = "0.2.0", git = "https://github.com/embassy-rs/e
 embassy-usb-logger = { version = "0.4.0", git = "https://github.com/embassy-rs/embassy", rev = "2e7a2b6" }
 log = "0.4"
 
-# WiFi Chip
+# WiFi Chip (CYW43)
 cyw43 = { version = "0.3.0", git = "https://github.com/embassy-rs/embassy", rev = "2e7a2b6", features = ["defmt", "firmware-logs"] }
 cyw43-pio = { version = "0.3.0", git = "https://github.com/embassy-rs/embassy", rev = "2e7a2b6", features = ["defmt"] }
 
@@ -112,6 +112,7 @@ embedded-sdmmc = "0.7.0"
 # Safely cast between byte slices and slices of another built-in fundamental number type.
 byte-slice-cast = { version = "1.2.0", default-features = false }
 ds323x = "0.6.0"
+atomic-polyfill = "1.0.3"
 
 
 # This table is used to specify the member crates of this workspace.
@@ -129,4 +130,3 @@ rust-version = "1.85"
 edition = "2024"
 # Rust follows the concept of Semantic Versioning.
 version = "0.1.0"
-
