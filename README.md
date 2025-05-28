@@ -13,7 +13,7 @@ Before running the project, ensure the following software is installed:
 -  [Rust Nightly Toolchain](https://rust-lang.org) with `thumbv8m-none-eabi` target
 -  [Python 3](https://www.python.org/downloads/)
 -  [XAMPP](https://www.apachefriends.org/index.html) for Apache server and MySQL
--  A serial terminal (e.g. `minicom`, `screen`, or `putty`) or log monitoring method
+-  A serial terminal or log monitoring method
 - Windows or Linux PC with WiFi adapter (for connecting to Pico AP)
 -  Git, Cargo, and other Rust dev tools
 
@@ -57,4 +57,3 @@ python windows_client.py
 
 Happy peeking detection!
 
-For any issues or improvements, feel free to fork the repo or open an issue.
